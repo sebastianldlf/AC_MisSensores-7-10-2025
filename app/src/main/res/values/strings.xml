@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MisSensores-7-10-2025</string>
+    <string name="tv_titulo">LISTA DE SENSORES</string>
+    <string name="btn_actualizar">Button</string>
+</resources>
